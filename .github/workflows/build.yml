@@ -30,7 +30,7 @@ permissions:
 jobs:
   continuous-delivery:
 
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     timeout-minutes: 10
 
     steps:
@@ -40,7 +40,7 @@ jobs:
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: 3.4.2
+          ruby-version: '3.4'
           bundler-cache: true
 
       - name: Deploy
